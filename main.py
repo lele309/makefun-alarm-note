@@ -4,4 +4,4 @@ TEXT = "Excuse my human: I rang twice, the snooze button negotiated a hostage de
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT)
+    f.write(TEXT.strip())
