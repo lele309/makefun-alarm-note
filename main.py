@@ -1,7 +1,7 @@
-import os
+from pathlib import Path
 
-TEXT = "Please excuse my human: I rang, they negotiated, the snooze button won on a technicality, and I am but a clock."
+LINE = "Please excuse my human: I rang, they negotiated, the snooze button won on a technicality, and I am but a clock."
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT.strip())
+out_dir = Path("/output")
+out_dir.mkdir(parents=True, exist_ok=True)
+(out_dir / "entry.txt").write_text(LINE.strip(), encoding="utf-8")
