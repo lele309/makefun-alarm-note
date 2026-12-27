@@ -1,7 +1,6 @@
 from pathlib import Path
 
-LINE = "Please excuse my human: I rang, they negotiated, the snooze button won on a technicality, and I am but a clock."
-
-out_dir = Path("/output")
-out_dir.mkdir(parents=True, exist_ok=True)
-(out_dir / "entry.txt").write_text(LINE.strip(), encoding="utf-8")
+note_line = "Dear boss: I rang at seven, he negotiated like it was a hostage situation, and snooze won. I am a clock, not a lawyer."
+note_target = Path("/output/entry.txt")
+note_target.parent.mkdir(parents=True, exist_ok=True)
+note_target.write_text(note_line.strip())
